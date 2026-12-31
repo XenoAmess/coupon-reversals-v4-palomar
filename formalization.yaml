@@ -21,7 +21,7 @@ sources:
     note: Selected results and supporting lemmas for preprint v4.
 status:
   scope: >-
-    The 71 entries in comparator.json are the verification targets.
+    The 208 entries in comparator.json are the verification targets.
     Challenge contains independent statements. Solution supplies their proofs.
   sorry_count: 0
   sorry_in_definitions: 0
