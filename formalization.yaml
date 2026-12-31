@@ -1,0 +1,42 @@
+version: "v0.4"
+project:
+  name: Sharp reversal gaps for random edge covers of 2-regular graphs
+  description: >-
+    Additional Lean lemmas for the comparison of edge cover probabilities. Each target and its hypotheses are given in the independent statement file.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.CO, math.PR]
+  msc2020: [05C70, 60C05, 05A16]
+sources:
+  - title: Sharp reversal gaps for random edge covers of 2-regular graphs
+    type: article
+    id: 10.5281/zenodo.25830457
+    location: https://doi.org/10.5281/zenodo.25830457
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Selected results and supporting lemmas for preprint v4.
+status:
+  scope: >-
+    The 147 entries in comparator.json are the verification targets.
+    Challenge contains independent statements. Solution supplies their proofs.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        Codex assisted with research, literature searches, proofs, writing,
+        formalization in Lean 4.37.1, computation and verification.
+  notes: Jin Xu is the responsible maintainer.
+review:
+  status: self-assessed
+fidelity:
+  divergences: >-
+    The scope is limited to the declarations listed in theorems.json. Conditional estimates keep all displayed assumptions. This package alone does not establish the full asymptotic statements of the preprint.
