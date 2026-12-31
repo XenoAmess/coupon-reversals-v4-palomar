@@ -6,7 +6,7 @@ Additional Lean lemmas for the comparison of edge cover probabilities. Each targ
 
 The scope is limited to the declarations listed in theorems.json. Conditional estimates keep all displayed assumptions. This package alone does not establish the full asymptotic statements of the preprint.
 
-Run lake build with the pinned toolchain. The comparator selects 128 statements.
+Run lake build with the pinned toolchain. The comparator selects 51 statements.
 Theorems are indexed by their names in [theorems.json](theorems.json), with
 lines in the original sources, [Challenge](Challenge.lean) and [Solution](Solution.lean).
 Challenge contains placeholders only for those statements. Solution provides
