@@ -2,11 +2,11 @@
 
 Jin Xu · [Preprint v4](https://doi.org/10.5281/zenodo.25830457) · [Proof repository](https://github.com/XenoAmess/coupon-reversals-v4-palomar) · MIT License
 
-Additional Lean lemmas for the comparison of edge cover probabilities. Each target and its hypotheses are given in the independent statement file.
+Finite word counts, matchings, cycle formulas, gap comparisons and deletion identities used as prerequisites.
 
 The scope is limited to the declarations listed in theorems.json. Conditional estimates keep all displayed assumptions. This package alone does not establish the full asymptotic statements of the preprint.
 
-Run lake build with the pinned toolchain. The comparator selects 51 statements.
+Run lake build with the pinned toolchain. The comparator selects 256 statements.
 Theorems are indexed by their names in [theorems.json](theorems.json), with
 lines in the original sources, [Challenge](Challenge.lean) and [Solution](Solution.lean).
 Challenge contains placeholders only for those statements. Solution provides
