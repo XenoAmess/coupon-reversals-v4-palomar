@@ -2,7 +2,7 @@ version: "v0.4"
 project:
   name: Sharp reversal gaps for random edge covers of 2-regular graphs
   description: >-
-    Signed merge identities, their interpretation at integer deadlines, disjoint hitting estimates, packing and peak comparisons, with the analytic and counting lemmas used by these proofs.
+    Additional Lean lemmas for the comparison of edge cover probabilities. Each target and its hypotheses are given in the independent statement file.
   authors: [Jin Xu]
   responsible_maintainers: [Jin Xu]
   license: MIT
@@ -21,7 +21,7 @@ sources:
     note: Selected results and supporting lemmas for preprint v4.
 status:
   scope: >-
-    The 384 entries in comparator.json are the verification targets.
+    The 71 entries in comparator.json are the verification targets.
     Challenge contains independent statements. Solution supplies their proofs.
   sorry_count: 0
   sorry_in_definitions: 0
